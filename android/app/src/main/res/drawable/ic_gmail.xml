@@ -1,0 +1,30 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Gmail White Base with subtle #e0e0e0 edge boundary definition -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#E0E0E0"
+        android:strokeWidth="1.5"
+        android:pathData="M24,2 L84,2 C96,2 106,12 106,24 L106,84 C106,96 96,106 84,106 L24,106 C12,106 2,96 2,84 L2,24 C2,12 12,2 24,2 Z" />
+    <!-- Gmail Official Signature M-Envelope (#EA4335, #4285F4, #FBBC04, #34A853) -->
+    <!-- Left Blue Bar -->
+    <path
+        android:fillColor="#4285F4"
+        android:pathData="M26,38 L26,72 C26,75 28.5,77 31.5,77 L38,77 L38,47 L26,38 Z" />
+    <!-- Right Green Bar -->
+    <path
+        android:fillColor="#34A853"
+        android:pathData="M82,38 L70,47 L70,77 L76.5,77 C79.5,77 82,75 82,72 L82,38 Z" />
+    <!-- Red Chevron Top V -->
+    <path
+        android:fillColor="#EA4335"
+        android:pathData="M26,38 L54,58 L82,38 L82,34 C82,31 79.5,29 76.5,29 L70,29 L54,41 L38,29 L31.5,29 C28.5,29 26,31 26,34 L26,38 Z" />
+    <!-- Yellow Corner Accent -->
+    <path
+        android:fillColor="#FBBC04"
+        android:pathData="M70,29 L82,38 L70,47 Z" />
+</vector>
+

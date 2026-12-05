@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- White 'in' Glyph centered in safe zone -->
+    <!-- 'i' dot -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M37,34 C39.5,34 41.5,32 41.5,29.5 C41.5,27 39.5,25 37,25 C34.5,25 32.5,27 32.5,29.5 C32.5,32 34.5,34 37,34 Z" />
+    <!-- 'i' body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M33,39 L41,39 L41,75 L33,75 Z" />
+    <!-- 'n' body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,39 L55.5,39 L55.5,44 C57,41 61.5,38.5 67,38.5 C77,38.5 81,44.5 81,55 L81,75 L73,75 L73,56.5 C73,50.5 70.5,46 64.5,46 C59,46 56,50 56,56.5 L56,75 L48,75 Z" />
+</vector>
+

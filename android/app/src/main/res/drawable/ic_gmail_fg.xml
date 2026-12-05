@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Gmail Official Signature M-Envelope -->
+    <path
+        android:fillColor="#4285F4"
+        android:pathData="M26,38 L26,72 C26,75 28.5,77 31.5,77 L38,77 L38,47 L26,38 Z" />
+    <path
+        android:fillColor="#34A853"
+        android:pathData="M82,38 L70,47 L70,77 L76.5,77 C79.5,77 82,75 82,72 L82,38 Z" />
+    <path
+        android:fillColor="#EA4335"
+        android:pathData="M26,38 L54,58 L82,38 L82,34 C82,31 79.5,29 76.5,29 L70,29 L54,41 L38,29 L31.5,29 C28.5,29 26,31 26,34 L26,38 Z" />
+    <path
+        android:fillColor="#FBBC04"
+        android:pathData="M70,29 L82,38 L70,47 Z" />
+</vector>
+

@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Official LinkedIn Blue Background -->
+    <path
+        android:fillColor="#0A66C2"
+        android:pathData="M0,0h108v108h-108z"/>
+    <!-- Official 'i' Dot -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M31.5,31.5m-5,0a5,5 0 1,0 10,0a5,5 0 1,0 -10,0"/>
+    <!-- Official 'i' Stem -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M27.2,42h8.6v35h-8.6z"/>
+    <!-- Official 'n' letterform -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M44.5,42h8.2v4.8h0.1c1.2,-2.2 4.1,-5.5 10,-5.5c10.7,0 12.7,7 12.7,16.2v19.5h-8.6v-17.3c0,-4.1 -0.1,-9.4 -5.7,-9.4c-5.8,0 -6.6,4.5 -6.6,9.1v17.6h-8.6z"/>
+</vector>

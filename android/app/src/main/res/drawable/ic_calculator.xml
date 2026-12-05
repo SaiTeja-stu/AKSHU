@@ -1,0 +1,36 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Material You Dark Surface -->
+    <path
+        android:fillColor="#1E232A"
+        android:pathData="M0,0h108v108h-108z"/>
+    <!-- Calculator Body Container -->
+    <path
+        android:fillColor="#2D333B"
+        android:pathData="M24,20h60a8,8 0 0,1 8,8v52a8,8 0 0,1 -8,8h-60a8,8 0 0,1 -8,-8v-52a8,8 0 0,1 8,-8z"/>
+    <!-- LCD Screen Area -->
+    <path
+        android:fillColor="#444C56"
+        android:pathData="M26,24h56a4,4 0 0,1 4,4v14a4,4 0 0,1 -4,4h-56a4,4 0 0,1 -4,-4v-14a4,4 0 0,1 4,-4z"/>
+    <!-- Plus symbol -->
+    <path
+        android:fillColor="#58A6FF"
+        android:pathData="M34,55h6v12h-6zM31,58h12v6h-12z"/>
+    <!-- Minus symbol -->
+    <path
+        android:fillColor="#58A6FF"
+        android:pathData="M65,58h14v6h-14z"/>
+    <!-- Multiply X symbol -->
+    <path
+        android:strokeColor="#FF7B72"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M32,74l10,10M42,74l-10,10"/>
+    <!-- Equals symbol -->
+    <path
+        android:fillColor="#7EE787"
+        android:pathData="M65,74h14v4h-14zM65,81h14v4h-14z"/>
+</vector>
